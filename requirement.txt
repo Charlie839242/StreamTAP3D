@@ -1,0 +1,15 @@
+av
+einops
+tqdm
+scipy
+opencv-python
+numpy<2
+matplotlib
+imageio[ffmpeg]
+huggingface_hub
+python-box[all]~=7.0
+Pillow
+safetensors
+omegaconf
+onnxruntime
+ninja

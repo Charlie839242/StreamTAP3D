@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+*.egg-info/
+*.so
+
+# Model weights (download separately, see README)
+checkpoints/
+
+# Evaluation data (download separately, see README)
+data/
+
+# Outputs
+outputs/
+
+# Optional curope kernel, not distributed
+third_party/ABot-Recon/abot_recon/modeling/pi3/models/curope/
